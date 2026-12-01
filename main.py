@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Pitch a Game in One Line — make.fun entry.
 
-Writes one original one-line game pitch (129 characters) to
-/output/entry.txt. Deterministic, no network, standard library only.
+Writes one original one-line game pitch to /output/entry.txt.
+Deterministic, no network, standard library only.
 """
 
 import os
 
 PITCH = (
-    "Swapmeet: trade memories at a night market \u2014 barter your childhood "
-    "for the skill you need to save it, then haggle to buy it back."
+    "Tideglass: rewind a sinking island one tide at a time, paying "
+    "with your own yesterdays to pull strangers from waves yet to fall."
 )
 
 
